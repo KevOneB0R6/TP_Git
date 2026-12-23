@@ -4,5 +4,7 @@ fichiers = sorted(Path("messages").glob("*.txt"))
 print("LE MUR DE L'ÉQUIPE")
 for f in fichiers:
     print(f.stem, ":", f.read_text(encoding="utf-8").strip())
+for f in fichiers[0:]:
+    print(f.stem, ":", f.read_text(encoding="utf-8").splitlines()[0])
 
 print(len(fichiers), "messages")
