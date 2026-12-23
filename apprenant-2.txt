@@ -1,1 +1,2 @@
 Conseil : git status avant tout
+Kévin : bonne idée
